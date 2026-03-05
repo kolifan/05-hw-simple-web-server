@@ -1,0 +1,21 @@
+{
+  "name": "05-hw-simple-web-server",
+  "version": "1.0.0",
+  "description": "node.js http server",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "cross-env PORT=8000 node http-text.js",
+    "dev": "node http-hw.js"
+  },
+  "keywords": [],
+  "author": "Igor Novitski",
+  "license": "ISC",
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "http": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
